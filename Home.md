@@ -3,4 +3,5 @@
 **Build New Project **
 
 New -> Project -> Other -> JavaProject
+
 ProjectName -> Properties -> JavaBuildPath -> AddExternalJars -> /apache-camel-*/lib
